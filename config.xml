@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget id="com.bp.wifizone" version="1.0.0"
+    xmlns="http://www.w3.org/ns/widgets"
+    xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>BP WiFi Zone</name>
+    <description>BP WiFi Zone customer app</description>
+    <author email="support@example.com" href="https://example.com">BP WiFi Zone</author>
+    <content src="index.html" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <preference name="AndroidPackageName" value="com.bp.wifizone" />
+    <platform name="android">
+        <allow-intent href="market:*" />
+    </platform>
+</widget>

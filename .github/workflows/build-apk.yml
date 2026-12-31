@@ -24,16 +24,12 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-          cache: gradle
 
       - name: Install Cordova
-        run: npm install --global cordova
+        run: npm install --global cordova@12
 
       - name: Add Android platform
-        run: |
-          if [ ! -d platforms/android ]; then
-            cordova platform add android
-          fi
+        run: cordova platform add android@13.0.0
 
       - name: Build debug APK
         run: cordova build android --debug
